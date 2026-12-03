@@ -93,8 +93,16 @@
 #### `// activity`
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed [commits](https://github.com/jeetjawale/leetcode-submissions/commit/69cac23024234d4faf54f91f94cd42b8fe0ec179) to `main` in [jeetjawale/leetcode-submissions](https://github.com/jeetjawale/leetcode-submissions) — *Time: 2 ms \(18.97%\), Space: 19.4 MB \(9.09%\) - LeetHub* · <sub>2 Nov</sub>
-2. ⬆️ Pushed [1 commit](https://github.com/jeetjawale/neetcode-submissions/commit/bc5f60da36f6c1bada240e11023a85e638948e79) to `main` in [jeetjawale/neetcode-submissions](https://github.com/jeetjawale/neetcode-submissions) — *Add: concatenation-of-array - submission-1* · <sub>2 Nov</sub>
+1. ❌ Closed PR [#21 chore\(deps\): bump toml from 1.1.3+spec-1.1.0 to 1.1.4+spec-…](https://github.com/jeetjawale/sysman/pull/21) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>3 Aug</sub>
+2. ❌ Closed PR [#22 chore\(deps\): bump clap from 4.6.4 to 4.6.6](https://github.com/jeetjawale/sysman/pull/22) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>10 Aug</sub>
+3. ❌ Closed PR [#23 chore\(deps\): bump async-trait from 0.1.91 to 0.1.92](https://github.com/jeetjawale/sysman/pull/23) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>17 Aug</sub>
+4. ❌ Closed PR [#24 chore\(deps\): bump thiserror from 2.0.19 to 2.0.20](https://github.com/jeetjawale/sysman/pull/24) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>17 Aug</sub>
+5. ❌ Closed PR [#20 chore\(deps\): bump criterion from 0.5.1 to 0.8.2](https://github.com/jeetjawale/sysman/pull/20) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>27 Jul</sub>
+6. ❌ Closed PR [#46 \[WIP\] Fix failing GitHub Actions job Backend Lint](https://github.com/jeetjawale/cron-manager/pull/46) in [jeetjawale/cron-manager](https://github.com/jeetjawale/cron-manager) · <sub>3 Dec</sub>
+7. 💪 Opened PR [#46 \[WIP\] Fix failing GitHub Actions job Backend Lint](https://github.com/jeetjawale/cron-manager/pull/46) in [jeetjawale/cron-manager](https://github.com/jeetjawale/cron-manager) · <sub>3 Dec</sub>
+8. 🌍 Made [jeetjawale/cron-manager](https://github.com/jeetjawale/cron-manager) public · <sub>17 Mar</sub>
+9. 🌍 Made [jeetjawale/sysman](https://github.com/jeetjawale/sysman) public · <sub>15 Apr</sub>
+10. ⬆️ Pushed [commits](https://github.com/jeetjawale/leetcode-submissions/commit/69cac23024234d4faf54f91f94cd42b8fe0ec179) to `main` in [jeetjawale/leetcode-submissions](https://github.com/jeetjawale/leetcode-submissions) — *Time: 2 ms \(18.97%\), Space: 19.4 MB \(9.09%\) - LeetHub* · <sub>2 Nov</sub>
 <!--END_SECTION:activity-->
 
 ---

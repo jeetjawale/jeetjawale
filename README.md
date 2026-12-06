@@ -93,8 +93,8 @@
 #### `// activity`
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed [2 commits](https://github.com/jeetjawale/cron-manager/compare/23c6a70c510c594534615cd41497246e1ea5a637...c63f7bb1802313f3ecda1328a187086106b61abc) to `main` in [jeetjawale/cron-manager](https://github.com/jeetjawale/cron-manager) — *Apply consistent Python formatting across backend code and…* · <sub>3 Dec</sub>
-2. ⬆️ Pushed [1 commit](https://github.com/jeetjawale/sysman/commit/adbfa203675946105989fc85824683e42cdcad0f) to `main` in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) — *fix: update Tokio for RUSTSEC-2026-0386* · <sub>3 Dec</sub>
+1. ⬆️ Pushed [commits](https://github.com/jeetjawale/sysman/commit/b3ac3177240badda8e1d7247142822036d7cef5c) to `main` in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) — *refactor: streamline project docs and remove unused code* · <sub>3 Dec</sub>
+2. ⬆️ Pushed [2 commits](https://github.com/jeetjawale/cron-manager/compare/23c6a70c510c594534615cd41497246e1ea5a637...c63f7bb1802313f3ecda1328a187086106b61abc) to `main` in [jeetjawale/cron-manager](https://github.com/jeetjawale/cron-manager) — *Apply consistent Python formatting across backend code and…* · <sub>3 Dec</sub>
 3. ❌ Closed PR [#21 chore\(deps\): bump toml from 1.1.3+spec-1.1.0 to 1.1.4+spec-…](https://github.com/jeetjawale/sysman/pull/21) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>3 Aug</sub>
 4. ❌ Closed PR [#22 chore\(deps\): bump clap from 4.6.4 to 4.6.6](https://github.com/jeetjawale/sysman/pull/22) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>10 Aug</sub>
 5. ❌ Closed PR [#23 chore\(deps\): bump async-trait from 0.1.91 to 0.1.92](https://github.com/jeetjawale/sysman/pull/23) in [jeetjawale/sysman](https://github.com/jeetjawale/sysman) · <sub>17 Aug</sub>
